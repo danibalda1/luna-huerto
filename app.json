@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Calendario Lunar del Huerto",
+    "slug": "luna-huerto",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#16351f"
+    },
+    "android": {
+      "package": "com.westlink.lunahuerto",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#16351f"
+      }
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.westlink.lunahuerto"
+    },
+    "plugins": ["expo-notifications"],
+    "extra": {
+      "eas": { "projectId": "luna-huerto" }
+    }
+  }
+}

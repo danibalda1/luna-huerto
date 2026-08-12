@@ -1,0 +1,32 @@
+{
+  "cultivos": [
+    { "name": "Tomate", "type": "fruto", "sow": [2, 3, 4, 5], "note": "Siembra en semillero y trasplanta en creciente. Fruto: mejor en luna creciente." },
+    { "name": "Pimiento", "type": "fruto", "sow": [2, 3, 4], "note": "Clima cálido. Siembra en semillero protegido." },
+    { "name": "Pepino", "type": "fruto", "sow": [3, 4, 5], "note": "Directo a tierra en luna creciente." },
+    { "name": "Calabacín", "type": "fruto", "sow": [3, 4, 5], "note": "Muy productivo. Siembra en creciente." },
+    { "name": "Calabaza", "type": "fruto", "sow": [4, 5], "note": "Ocupa espacio: deja 1-2 m entre plantas." },
+    { "name": "Berenjena", "type": "fruto", "sow": [2, 3], "note": "Necesita calor constante." },
+    { "name": "Judía", "type": "fruto", "sow": [4, 5, 6], "note": "Directo a tierra, en hileras." },
+    { "name": "Lechuga", "type": "hoja", "sow": [1, 2, 3, 4, 9, 10, 11, 12], "note": "Todo el año en climas suaves. Hoja: mejor en creciente." },
+    { "name": "Acelga", "type": "hoja", "sow": [2, 3, 4, 8, 9], "note": "Resistente y fácil." },
+    { "name": "Espinaca", "type": "hoja", "sow": [2, 3, 9, 10], "note": "Prefiere temperaturas frescas." },
+    { "name": "Col / Repollo", "type": "hoja", "sow": [3, 4, 7, 8], "note": "Trasplanta en menguante descendente." },
+    { "name": "Coliflor", "type": "hoja", "sow": [4, 5, 6], "note": "Evita que le falte agua al formar la pella." },
+    { "name": "Brócoli", "type": "hoja", "sow": [3, 4, 7, 8], "note": "Dos cosechas posibles al año." },
+    { "name": "Albahaca", "type": "hoja", "sow": [3, 4, 5], "note": "Aromática: siembra en creciente, cosecha las hojas en menguante." },
+    { "name": "Zanahoria", "type": "raiz", "sow": [2, 3, 4, 8, 9], "note": "Raíz: mejor en luna menguante." },
+    { "name": "Patata", "type": "raiz", "sow": [3, 4], "note": "Planta la patata de siembra en menguante." },
+    { "name": "Cebolla", "type": "raiz", "sow": [1, 2, 3], "note": "Bulbo: siembra en menguante." },
+    { "name": "Ajo", "type": "raiz", "sow": [10, 11, 12, 1], "note": "Planta los dientes en menguante, con punta hacia arriba." },
+    { "name": "Puerro", "type": "raiz", "sow": [2, 3], "note": "Trasplanta en menguante." },
+    { "name": "Remolacha", "type": "raiz", "sow": [3, 4, 7, 8], "note": "Raíz en menguante." },
+    { "name": "Nabo", "type": "raiz", "sow": [3, 4, 8, 9], "note": "Rápido: lista en 2 meses." },
+    { "name": "Rábano", "type": "raiz", "sow": [2, 3, 4, 8, 9], "note": "Muy rápido, siembra escalonada." },
+    { "name": "Perejil", "type": "hoja", "sow": [2, 3, 4, 9], "note": "Germina lento: remoja las semillas antes." },
+    { "name": "Fresas", "type": "fruto", "sow": [3, 4, 9], "note": "Plantón en creciente. Fruto perenne." },
+    { "name": "Melón", "type": "fruto", "sow": [4, 5], "note": "Necesita calor y sol directo." },
+    { "name": "Sandía", "type": "fruto", "sow": [4, 5], "note": "Igual que el melón: mucho sol." },
+    { "name": "Guisante", "type": "fruto", "sow": [1, 2, 10, 11], "note": "Tolera el frío: siembra temprano o tardío." },
+    { "name": "Haba", "type": "fruto", "sow": [10, 11, 12, 1, 2], "note": "Siembra de otoño en climas templados." }
+  ]
+}
